@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CrashTwin3D collision investigation workspace" />
+  <title>CrashTwin3D | Collision investigation workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="auth-screen" id="auth-screen">
+    <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+    <div class="auth-brand"><div class="brand-mark"><span></span><span></span><span></span></div><div><div class="brand-name">CrashTwin<span>3D</span></div><div class="brand-caption">forensic workspace</div></div></div>
+    <div class="auth-layout">
+      <div class="auth-intro"><div class="eyebrow accent">MULTIMODAL COLLISION INTELLIGENCE</div><h1>Make the scene<br><em>evidence-ready.</em></h1><p>Bring impact telemetry, visual evidence, 3D geometry, and forensic analysis into one investigation workspace.</p><div class="auth-points"><span><b>01</b> Capture the event</span><span><b>02</b> Reconstruct the scene</span><span><b>03</b> Report with confidence</span></div></div>
+      <div class="auth-card">
+        <div class="auth-card-top"><div><div class="eyebrow" id="auth-kicker">SECURE WORKSPACE ACCESS</div><h2 id="auth-title">Welcome back</h2></div><button class="theme-toggle auth-theme-toggle" type="button" aria-label="Toggle theme">☼</button></div>
+        <p class="auth-subtitle" id="auth-subtitle">Sign in to continue to your collision cases.</p>
+        <form id="auth-form">
+          <label class="field-label" for="auth-email">Work email</label><input class="auth-input" id="auth-email" name="email" type="email" placeholder="you@crashtwin3d.com" autocomplete="email" required>
+          <label class="field-label" for="auth-password">Password</label><div class="password-wrap"><input class="auth-input" id="auth-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="8" required><button type="button" class="password-toggle" aria-label="Show password">◉</button></div>
+          <div class="auth-options"><label><input type="checkbox" id="remember-me"> <span>Remember this device</span></label><span class="password-help">Password reset: contact an administrator</span></div>
+          <button class="auth-submit" type="submit"><span id="auth-submit-text">Sign in to workspace</span><span>↗</span></button>
+          <div class="auth-error" id="auth-error" role="alert"></div>
+        </form>
+        <p class="auth-switch"><span id="auth-switch-copy">New to CrashTwin3D?</span> <button class="link-button" id="auth-switch" type="button">Create an account</button></p>
+        <div class="auth-foot"><span class="status-dot"></span> Encrypted session · MongoDB identity layer</div>
+      </div>
+    </div>
+    <div class="auth-footer"><span>CRASHTWIN3D / MP-I EVALUATION</span><span>JAYPEE UNIVERSITY OF INFORMATION TECHNOLOGY · 2026</span></div>
+  </section>
+
+  <div class="app-shell" id="workspace-shell">
+    <aside class="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div>
+          <div class="brand-name">CrashTwin<span>3D</span></div>
+          <div class="brand-caption">forensic workspace</div>
+        </div>
+      </div>
+
+      <div class="workspace-switcher">
+        <div class="eyebrow">ACTIVE WORKSPACE</div>
+        <button class="workspace-button" type="button"><span class="status-dot"></span><span>MP-I Evaluation</span><span class="chevron">⌄</span></button>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <div class="nav-label">INVESTIGATE</div>
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◈</span>Overview</button>
+        <button class="nav-item" data-view="evidence"><span class="nav-icon">⌁</span>Evidence intake</button>
+        <button class="nav-item" data-view="telemetry"><span class="nav-icon">⌁</span>IoT telemetry <span class="nav-badge">1</span></button>
+        <button class="nav-item" data-view="reconstruction"><span class="nav-icon">◇</span>3D reconstruction</button>
+        <button class="nav-item" data-view="analysis"><span class="nav-icon">⊙</span>Forensic analysis</button>
+      </nav>
+
+      <div class="nav-divider"></div>
+      <nav class="primary-nav" aria-label="Workspace navigation">
+        <div class="nav-label">OUTPUT</div>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▤</span>Reports</button>
+        <button class="nav-item" data-view="datasets"><span class="nav-icon">▦</span>Dataset register</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="pipeline-card">
+          <div class="pipeline-top"><span>PIPELINE READINESS</span><span class="mono">01 / 04</span></div>
+          <div class="progress-track"><div class="progress-fill"></div></div>
+          <p>IoT event simulation is ready. Connect the next module when the reconstruction prototype is available.</p>
+        </div>
+        <button class="profile-button" type="button"><span class="avatar">PS</span><span><strong>Project team</strong><small>4 collaborators</small></span><span class="more">•••</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="breadcrumb-title">Overview</strong></div>
+        <div class="top-actions">
+          <span class="sync-status"><span class="status-dot"></span>Demo data synced</span>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☼</button>
+          <button class="icon-button" type="button" title="Notifications">♧<span class="notification-dot"></span></button>
+          <button class="help-button" type="button">?</button>
+          <button class="signout-button" id="signout-button" type="button">Sign out</button>
+        </div>
+      </header>
+
+      <div class="content-wrap" id="app-content">
+        <section class="view-panel active-view" data-panel="overview">
+          <div class="page-heading">
+            <div>
+              <div class="eyebrow accent">COLLISION CASE / CT-2026-014</div>
+              <h1>Investigation overview</h1>
+              <p>One evidence trail. Four connected modules. A defensible reconstruction.</p>
+            </div>
+            <div class="heading-actions"><button class="secondary-button" id="open-intake"><span>＋</span> Add evidence</button><button class="primary-button" id="generate-report"><span>↗</span> Generate report</button></div>
+          </div>
+
+          <div class="case-banner">
+            <div class="case-id"><span class="case-pulse"></span><div><span class="eyebrow">ACTIVE CASE</span><strong>CT-2026-014</strong></div></div>
+            <div class="case-meta"><span><b>Incident</b> Simulated collision</span><span><b>Captured</b> 15 Jul 2026, 14:32 UTC</span><span><b>Location</b> 28.6139° N, 77.2090° E</span></div>
+            <span class="case-status">IN REVIEW</span>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-header"><span>PEAK IMPACT</span><span class="metric-icon orange">⚡</span></div><div class="metric-value">4.00 <small>g</small></div><div class="metric-foot"><span class="trend-up">↑ 14.2%</span> above trigger threshold</div></article>
+            <article class="metric-card"><div class="metric-header"><span>SCENE COVERAGE</span><span class="metric-icon cyan">◌</span></div><div class="metric-value">72 <small>%</small></div><div class="metric-foot"><span class="trend-neutral">18 / 25</span> frames selected</div></article>
+            <article class="metric-card"><div class="metric-header"><span>DAMAGE REGIONS</span><span class="metric-icon red">⊙</span></div><div class="metric-value">06</div><div class="metric-foot"><span class="trend-neutral">SAM 2</span> segmentation queued</div></article>
+            <article class="metric-card"><div class="metric-header"><span>CASE CONFIDENCE</span><span class="metric-icon green">✓</span></div><div class="metric-value">84 <small>%</small></div><div class="metric-foot"><span class="trend-up">Good</span> evidence alignment</div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel reconstruction-panel">
+              <div class="panel-heading"><div><div class="eyebrow">MODULE 02 / GEOMETRY</div><h2>Scene reconstruction</h2></div><span class="module-state pending"><i></i> Prototype view</span></div>
+              <div class="scene-view" id="scene-view">
+                <div class="scene-toolbar"><span class="scene-label"><i></i> RECONSTRUCTION PREVIEW</span><div><button class="scene-control active" data-scene="perspective">Perspective</button><button class="scene-control" data-scene="top">Top</button><button class="scene-control" data-scene="damage">Damage</button></div></div>
+                <canvas id="scene-canvas" aria-label="Stylized collision scene reconstruction preview"></canvas>
+                <div class="scene-scale"><span>0 m</span><i></i><span>5 m</span></div>
+                <div class="scene-coordinates">X 2.84 &nbsp; Y -1.12 &nbsp; Z 0.06</div>
+                <div class="scene-legend"><span><i class="legend-point"></i> point cloud</span><span><i class="legend-damage"></i> damage mask</span></div>
+              </div>
+              <div class="panel-footer"><span><b>Input</b> 18 selected frames</span><span><b>Model</b> DUSt3R / MASt3R</span><button class="text-button" data-view-target="reconstruction">Open workspace ↗</button></div>
+            </article>
+
+            <article class="panel telemetry-panel">
+              <div class="panel-heading"><div><div class="eyebrow">MODULE 01 / EDGE NODE</div><h2>Impact telemetry</h2></div><span class="module-state live"><i></i> Live simulation</span></div>
+              <div class="telemetry-chart-wrap"><div class="chart-y-labels"><span>5g</span><span>2.5g</span><span>0g</span></div><canvas id="telemetry-canvas" aria-label="Impact telemetry chart"></canvas><div class="chart-x-labels"><span>14:31:50</span><span>14:32:00</span><span>14:32:10</span></div></div>
+              <div class="telemetry-reading"><div><span class="eyebrow">CURRENT PEAK</span><strong>4.00 <small>g-force</small></strong></div><span class="trigger-chip">THRESHOLD 3.5g</span></div>
+              <div class="telemetry-details"><div><span>Device ID</span><b>ESP32_CRASHTWIN_01</b></div><div><span>GPS lock</span><b class="green-text">● 28.6139, 77.2090</b></div><div><span>Payload latency</span><b>184 ms</b></div></div>
+              <div class="panel-footer"><span><b>Event</b> collision_detected</span><button class="text-button" data-view-target="telemetry">Inspect telemetry ↗</button></div>
+            </article>
+          </div>
+
+          <div class="lower-grid">
+            <article class="panel module-panel"><div class="panel-heading"><div><div class="eyebrow">SYSTEM STATUS</div><h2>Module pipeline</h2></div><button class="icon-button small" title="Refresh status">↻</button></div><div class="module-list"><div class="module-row"><span class="module-number done">01</span><div><strong>Accident detection & telemetry</strong><small>ESP32 · MPU6050 · NEO-6M GPS</small></div><span class="row-status ready">Ready</span><span class="row-arrow">›</span></div><div class="module-row"><span class="module-number progress">02</span><div><strong>3D reconstruction</strong><small>Frame selection · DUSt3R / MASt3R</small></div><span class="row-status building">Prototype</span><span class="row-arrow">›</span></div><div class="module-row"><span class="module-number queued">03</span><div><strong>Damage segmentation</strong><small>SAM 2 · CarDD validation</small></div><span class="row-status queued-text">Queued</span><span class="row-arrow">›</span></div><div class="module-row"><span class="module-number queued">04</span><div><strong>Forensic report</strong><small>Open3D metrics · ReportLab PDF</small></div><span class="row-status queued-text">Queued</span><span class="row-arrow">›</span></div></div></article>
+            <article class="panel activity-panel"><div class="panel-heading"><div><div class="eyebrow">CASE LOG</div><h2>Recent activity</h2></div><button class="text-button">View all</button></div><div class="activity-list"><div class="activity-item"><span class="activity-icon orange">⚡</span><div><strong>Collision event received</strong><small>ESP32_CRASHTWIN_01 · 14:32:00 UTC</small></div><time>2m</time></div><div class="activity-item"><span class="activity-icon cyan">⌁</span><div><strong>18 frames marked for reconstruction</strong><small>Walk-around footage · 1920 × 1080</small></div><time>18m</time></div><div class="activity-item"><span class="activity-icon purple">▣</span><div><strong>Case workspace created</strong><small>Pranshul Sharma · 15 Jul 2026</small></div><time>1d</time></div></div></article>
+          </div>
+        </section>
+
+        <section class="view-panel" data-panel="evidence"><div class="page-heading"><div><div class="eyebrow accent">MODULE 00 / INTAKE</div><h1>Evidence intake</h1><p>Bring the scene, sensor event, and supporting files into one case record.</p></div><button class="primary-button" id="upload-button"><span>↑</span> Upload files</button></div><div class="upload-zone" id="upload-zone"><div class="upload-orbit">↑</div><h2>Drop scene evidence here</h2><p>Images, MP4 video, telemetry JSON, or a reconstructed point cloud</p><button class="secondary-button">Choose files</button><input type="file" id="file-input" hidden multiple /></div><div class="panel evidence-table"><div class="table-heading"><h2>Case evidence</h2><span class="count-chip">4 assets</span></div><div class="table-row table-head"><span>Asset</span><span>Type</span><span>Source</span><span>Status</span><span></span></div><div class="table-row"><span class="file-name">walkaround_session_01.mp4</span><span>Video</span><span>Field capture</span><span class="row-status building">Processing</span><span>•••</span></div><div class="table-row"><span class="file-name">impact_telemetry.json</span><span>Telemetry</span><span>ESP32 node</span><span class="row-status ready">Verified</span><span>•••</span></div><div class="table-row"><span class="file-name">front_damage_01.jpg</span><span>Image</span><span>Field capture</span><span class="row-status ready">Indexed</span><span>•••</span></div><div class="table-row"><span class="file-name">scene_preview.ply</span><span>Point cloud</span><span>Demo asset</span><span class="row-status building">Preview</span><span>•••</span></div></div></section>
+
+        <section class="view-panel" data-panel="telemetry"><div class="page-heading"><div><div class="eyebrow accent">MODULE 01 / EDGE NODE</div><h1>IoT telemetry</h1><p>Trace the collision signal from sensor threshold to case event.</p></div><span class="module-state live large"><i></i> Simulation connected</span></div><div class="telemetry-detail-grid"><article class="panel signal-panel"><div class="panel-heading"><div><div class="eyebrow">ACCELEROMETER SIGNAL</div><h2>Impact signature</h2></div><span class="trigger-chip">4.00 g peak</span></div><canvas id="telemetry-detail-canvas"></canvas><div class="signal-caption"><span><i class="signal-line"></i> vector magnitude</span><span><i class="threshold-line"></i> 3.5g trigger</span></div></article><article class="panel payload-panel"><div class="panel-heading"><div><div class="eyebrow">TRANSMISSION</div><h2>Event payload</h2></div><span class="module-state live"><i></i> Sent</span></div><pre>{
+  "device_id": "ESP32_CRASHTWIN_01",
+  "event_type": "COLLISION_DETECTED",
+  "peak_g_force": 4.00,
+  "gps": {
+    "lat": 28.6139,
+    "lon": 77.2090
+  },
+  "timestamp": "2026-07-15T14:32:00Z"
+}</pre><button class="secondary-button copy-button">Copy payload</button></article></div></section>
+
+        <section class="view-panel" data-panel="reconstruction"><div class="page-heading"><div><div class="eyebrow accent">MODULE 02 / GEOMETRY</div><h1>3D reconstruction</h1><p>Review selected frames and the current scene geometry output.</p></div><button class="secondary-button">＋ Select frames</button></div><div class="reconstruction-workspace panel"><div class="workspace-toolbar"><span class="module-state pending"><i></i> Prototype geometry</span><div><button class="scene-control active" data-scene="perspective">Perspective</button><button class="scene-control" data-scene="top">Top</button><button class="scene-control" data-scene="damage">Damage</button></div></div><div class="large-scene"><canvas id="scene-detail-canvas"></canvas><div class="scene-label"><i></i> 3D POINT CLOUD PREVIEW</div><div class="scene-coordinates">X 2.84 &nbsp; Y -1.12 &nbsp; Z 0.06</div></div><div class="reconstruction-stats"><div><span>Frames selected</span><strong>18 / 25</strong></div><div><span>Point density</span><strong>1.8M pts</strong></div><div><span>Model confidence</span><strong>72%</strong></div><div><span>Scale reference</span><strong>Pending</strong></div></div></div></section>
+
+        <section class="view-panel" data-panel="analysis"><div class="page-heading"><div><div class="eyebrow accent">MODULE 03 / FORENSICS</div><h1>Forensic analysis</h1><p>Structured measurements will connect segmented damage to the reconstructed scene.</p></div><span class="module-state pending large"><i></i> Awaiting SAM 2 output</span></div><div class="analysis-grid"><article class="panel damage-panel"><div class="panel-heading"><div><div class="eyebrow">DAMAGE SEGMENTATION</div><h2>Regions of interest</h2></div><span class="count-chip">06 queued</span></div><div class="damage-preview"><div class="damage-car"></div><span class="damage-tag tag-one">R01 · front impact</span><span class="damage-tag tag-two">R02 · hood deformation</span><span class="damage-tag tag-three">R03 · debris</span><div class="preview-overlay">SAM 2 PREVIEW</div></div><div class="damage-list"><span><i class="damage-swatch red"></i>Front bumper <b>0.92</b></span><span><i class="damage-swatch orange"></i>Hood deformation <b>0.87</b></span><span><i class="damage-swatch yellow"></i>Debris field <b>0.71</b></span></div></article><article class="panel measurements-panel"><div class="panel-heading"><div><div class="eyebrow">MEASUREMENTS</div><h2>Forensic metrics</h2></div></div><div class="measurement-list"><div><span>Crush depth</span><strong>-- <small>cm</small></strong><em>Needs calibrated scale</em></div><div><span>Debris field area</span><strong>-- <small>m²</small></strong><em>Needs 3D mask</em></div><div><span>Impact trajectory</span><strong>-- <small>°</small></strong><em>Needs scene alignment</em></div></div><div class="measurement-note"><span>i</span><p>These values will become reportable once the reconstructed scene is scale-calibrated and SAM 2 masks are available.</p></div></article></div></section>
+
+        <section class="view-panel" data-panel="reports"><div class="page-heading"><div><div class="eyebrow accent">OUTPUT / DOCUMENTATION</div><h1>Forensic reports</h1><p>Turn aligned telemetry, geometry, and evidence into a reviewable case record.</p></div><button class="primary-button" id="report-button"><span>↗</span> Generate report</button></div><div class="report-empty panel"><div class="report-icon">▤</div><h2>No final report yet</h2><p>The first report will compile your IoT event, evidence register, reconstruction preview, and forensic-analysis status.</p><button class="secondary-button" id="report-button-secondary">Generate demo report</button></div></section>
+        <section class="view-panel" data-panel="datasets"><div class="page-heading"><div><div class="eyebrow accent">OUTPUT / DATA</div><h1>Dataset register</h1><p>Keep source datasets and your future CrashTwin3D collection traceable.</p></div><button class="secondary-button">＋ Register dataset</button></div><div class="dataset-grid"><article class="dataset-card"><div class="dataset-top"><span class="dataset-type vision">VISION</span><span>External</span></div><h2>CarDD</h2><p>Car Damage Detection Dataset</p><div class="dataset-stats"><span><b>4,000</b> images</span><span><b>6</b> classes</span></div><div class="dataset-foot">SAM 2 validation <span>→</span></div></article><article class="dataset-card"><div class="dataset-top"><span class="dataset-type video">VIDEO</span><span>External</span></div><h2>MAD-CARS</h2><p>Memory-Augmented Driving</p><div class="dataset-stats"><span><b>70k</b> videos</span><span><b>85</b> frames/video</span></div><div class="dataset-foot">3D reconstruction <span>→</span></div></article><article class="dataset-card"><div class="dataset-top"><span class="dataset-type crash">CRASH</span><span>External</span></div><h2>CCD</h2><p>Car Crash Dataset</p><div class="dataset-stats"><span><b>4,500</b> videos</span><span><b>1,500</b> crash</span></div><div class="dataset-foot">Detection context <span>→</span></div></article></div></section>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"><span>✓</span><div><strong>Report queued</strong><small>Demo forensic report is being prepared.</small></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
